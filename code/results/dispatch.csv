@@ -1,0 +1,12 @@
+requests,structure,time_s
+1000,binary heap,0.00154
+1000,sorted list (insort),0.00120
+1000,unsorted list + max scan,0.02369
+10000,binary heap,0.02200
+10000,sorted list (insort),0.02609
+10000,unsorted list + max scan,1.38677
+20000,binary heap,0.02017
+20000,sorted list (insort),0.02569
+20000,unsorted list + max scan,6.38512
+100000,binary heap,0.14922
+100000,sorted list (insort),0.36017

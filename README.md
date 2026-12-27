@@ -87,11 +87,11 @@ The data is synthetic. We had no live road or flood data, so `make_instance` in 
 - Camp siting ignores capacity. It is only enforced in the assignment step.
 - There is no traffic, and the flood spreads out from the river at a steady rate.
 
-## Team
+## Team Members
 
-- Mohid Arshad
-- Mohammad Hasnain
-- Tahir Mehmood
+- **Mohid Arshad** — [GitHub](https://github.com/akamohid) | [LinkedIn](https://www.linkedin.com/in/akamohid/)  
+- **Mohammad Hasnain** — [LinkedIn](https://www.linkedin.com/in/mohammad-hasnain-3670452a7/)  
+- **Tahir Mehmood** — [LinkedIn](https://www.linkedin.com/in/tahir-mehmood-622a412a0/)
 
 ## License
 
